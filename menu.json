@@ -1,0 +1,102 @@
+{
+  "menus": {
+    "101": {
+      "restaurantName": "Burger King",
+      "categories": [
+        {
+          "title": "Burgers",
+          "items": [
+            {
+              "id": "b101",
+              "name": "Whopper",
+              "description": "Classic flame-grilled beef burger with fresh vegetables.",
+              "price": 199,
+              "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+            },
+            {
+              "id": "b102",
+              "name": "Chicken Burger",
+              "description": "Crispy chicken burger with lettuce and creamy sauce.",
+              "price": 179,
+              "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=500"
+            }
+          ]
+        },
+        {
+          "title": "Fries & Sides",
+          "items": [
+            {
+              "id": "b103",
+              "name": "French Fries",
+              "description": "Crispy golden fries.",
+              "price": 99,
+              "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500"
+            }
+          ]
+        }
+      ]
+    },
+
+    "102": {
+      "restaurantName": "Paradise Biryani",
+      "categories": [
+        {
+          "title": "Biryani",
+          "items": [
+            {
+              "id": "p101",
+              "name": "Chicken Biryani",
+              "description": "Aromatic basmati rice cooked with tender chicken and traditional spices.",
+              "price": 299,
+              "image": "https://images.unsplash.com/photo-1563379091339-03246963d96c?w=500"
+            },
+            {
+              "id": "p102",
+              "name": "Mutton Biryani",
+              "description": "Flavorful basmati rice with tender mutton and aromatic spices.",
+              "price": 399,
+              "image": "https://images.unsplash.com/photo-1545247181-516773cae754?w=500"
+            }
+          ]
+        },
+        {
+          "title": "Starters",
+          "items": [
+            {
+              "id": "p103",
+              "name": "Chicken 65",
+              "description": "Crispy spicy fried chicken starter.",
+              "price": 229,
+              "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500"
+            }
+          ]
+        }
+      ]
+    },
+
+    "103": {
+      "restaurantName": "Pizza Hut",
+      "categories": [
+        {
+          "title": "Pizzas",
+          "items": [
+            {
+              "id": "ph101",
+              "name": "Margherita Pizza",
+              "description": "Classic pizza topped with tomato, mozzarella and basil.",
+              "price": 249,
+              "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500"
+            },
+            {
+              "id": "ph102",
+              "name": "Farmhouse Pizza",
+              "description": "Pizza loaded with fresh vegetables and mozzarella.",
+              "price": 349,
+              "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=500"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
